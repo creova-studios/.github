@@ -1,9 +1,9 @@
 # CREOVA Studios
 
-**Digital Product Studio, Venture Engineering & Interactive Media**  
+**Creative Storytelling Studio and Lifestyle Brand**  
 Ontario, Canada · [creova.one](https://www.creova.one) · Led by [Justin Mafie (`@creova-gif`)](https://github.com/creova-gif)
 
-CREOVA Studios designs and builds digital products, interactive multilingual media platforms, and internal governance systems with strict security, accessibility, and automated verification standards.
+CREOVA Multimedia Studio helps cultural organizations, community builders, and purpose-led businesses turn events and programs into stories that grow participation, prove impact, and keep people connected, and builds digital products, interactive multilingual media platforms, accessibility, and automated verification standards.
 
 ### Public Repositories
 - **[SEEN (`creova-studios/seen`)](https://github.com/creova-studios/seen)** — Multilingual (`EN`/`FR`/`ES`) interactive digital storytelling platform across React web and Expo React Native, backed by typed `demo` and Supabase Row-Level Security (RLS) data adapters.
